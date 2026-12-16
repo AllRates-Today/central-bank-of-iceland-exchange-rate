@@ -32,20 +32,20 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-15 by Central Bank of Iceland — 10 rates. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-16 by Central Bank of Iceland — 10 rates. Updated 2026-12-16.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| CAD | ISK | middle | 88.06 |
-| CHF | ISK | middle | 146.34 |
-| DKK | ISK | middle | 18.246 |
-| EUR | ISK | middle | 136.4 |
-| GBP | ISK | middle | 162.99 |
-| JPY | ISK | middle | 0.7843 |
-| NOK | ISK | middle | 12.577 |
-| SEK | ISK | middle | 12.021 |
-| USD | ISK | middle | 127.08 |
-| XDR | ISK | middle | 169.04 |
+| CAD | ISK | middle | 88.09 |
+| CHF | ISK | middle | 146.04 |
+| DKK | ISK | middle | 18.219 |
+| EUR | ISK | middle | 136.2 |
+| GBP | ISK | middle | 162.37 |
+| JPY | ISK | middle | 0.7854 |
+| NOK | ISK | middle | 12.569 |
+| SEK | ISK | middle | 11.98 |
+| USD | ISK | middle | 127.24 |
+| XDR | ISK | middle | 169.01 |
 
 </details>
 
